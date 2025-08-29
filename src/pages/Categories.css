@@ -1,0 +1,45 @@
+.categories-page {
+  background-color: #0d1117;
+  color: white;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.categories-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.accordion-button {
+  background-color: #161b22 !important;
+  color: white !important;
+  font-size: 1.2rem;
+}
+
+.accordion-body {
+  background-color: #0d1117 !important;
+}
+
+.movie-card {
+  background-color: #161b22;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  height: 100%;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #161b22;
+  color: #aaa;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 3rem;
+}

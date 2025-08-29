@@ -1,0 +1,38 @@
+.container {
+    background-color: #0d1117;
+    color: white;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+body {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+/* Reduce top margin for the login container */
+.auth-form {
+    margin-top: 16px;
+    /* or a smaller value, adjust as needed */
+}
+
+/* Optionally, reduce margin on the heading */
+.auth-form h2,
+.text-center.mb-4 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    /* or adjust as needed */
+}
+
+/* Reduce top margin for the container */
+.container {
+    margin-top: 16px !important;
+    /* override default if needed */
+}
